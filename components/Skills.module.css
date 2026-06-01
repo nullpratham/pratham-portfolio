@@ -1,0 +1,180 @@
+.skills {
+  padding: 120px 0;
+  border-top: 1px solid var(--border);
+  position: relative;
+}
+
+.skills::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(74,144,255,0.3), transparent);
+}
+
+.head {
+  margin-bottom: 72px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(48px, 6vw, 80px);
+  font-weight: 900;
+  letter-spacing: -3px;
+  line-height: 0.95;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+
+.title em {
+  font-style: italic;
+  color: var(--neon-blue);
+}
+
+.subtitle {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+/* ── RADAR ── */
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.radarWrap {
+  display: flex;
+  justify-content: center;
+}
+
+.radarSvg {
+  width: 100%;
+  max-width: 280px;
+  height: auto;
+}
+
+/* ── BARS ── */
+.bars {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.barRow {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.barMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.barName {
+  font-size: 13px;
+  color: var(--text-2);
+  font-weight: 500;
+}
+
+.barPct {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 0.05em;
+}
+
+.barTrack {
+  height: 4px;
+  background: var(--surface-2);
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: 100px;
+  background: linear-gradient(90deg, var(--accent), var(--neon-blue));
+  transform-origin: left center;
+}
+
+/* ── TAGS ── */
+.right {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.skillRow {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.rowLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.rowDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.tagRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skillTag {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--text-2);
+  cursor: default;
+  transition: border-color 0.2s ease,
+              color 0.2s ease,
+              background 0.2s ease,
+              transform 0.2s ease;
+}
+
+.skillTag:hover {
+  border-color: var(--border-glow);
+  color: var(--text);
+  background: var(--accent-dim);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .body {
+    grid-template-columns: 1fr;
+    gap: 56px;
+  }
+}
