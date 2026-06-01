@@ -172,12 +172,6 @@ export default function Hero() {
           </div>
         </div>
       </div>
-
-      {/* Scroll indicator */}
-      <div className={styles.scrollHint} aria-hidden="true">
-        <div className={styles.scrollLine} />
-        <span className="mono" style={{ fontSize: 10 }}>Scroll</span>
-      </div>
     </section>
   );
 }

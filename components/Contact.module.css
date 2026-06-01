@@ -150,3 +150,20 @@
     text-align: center;
   }
 }
+
+/* Shrink the email pill so it fits narrow phones (no overflow/clipping) */
+@media (max-width: 420px) {
+  .email {
+    font-size: 14px;
+    padding: 16px 20px;
+    gap: 8px;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 360px) {
+  .email {
+    font-size: 12.5px;
+    padding: 14px 16px;
+  }
+}
