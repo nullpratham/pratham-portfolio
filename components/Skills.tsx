@@ -8,11 +8,11 @@ gsap.registerPlugin(ScrollTrigger);
 
 // Radar chart data
 const RADAR_SKILLS = [
-  { label: 'Frontend', value: 90 },
-  { label: 'Backend', value: 70 },
-  { label: 'UI/UX', value: 82 },
-  { label: 'DevOps', value: 55 },
-  { label: 'AI/ML', value: 65 },
+  { label: 'Frontend', value: 86 },
+  { label: 'Backend', value: 72 },
+  { label: 'CS Core', value: 78 },
+  { label: 'Data', value: 68 },
+  { label: 'AI/ML', value: 76 },
 ];
 
 // Detailed skill rows
@@ -20,32 +20,32 @@ const SKILL_ROWS = [
   {
     category: 'Languages',
     color: 'var(--accent)',
-    skills: ['JavaScript', 'TypeScript', 'Python', 'C++', 'SQL'],
+    skills: ['Python', 'C++', 'SQL', 'JavaScript', 'TypeScript', 'Swift'],
   },
   {
     category: 'Frontend',
     color: 'var(--neon-blue)',
-    skills: ['React', 'Next.js', 'GSAP', 'Framer Motion', 'Tailwind CSS', 'HTML/CSS'],
+    skills: ['React', 'Next.js', 'HTML/CSS', 'TypeScript', 'GSAP', 'Lenis'],
   },
   {
     category: 'Backend & DB',
     color: 'var(--neon-violet)',
-    skills: ['Node.js', 'Express', 'Firebase', 'PostgreSQL', 'MongoDB', 'REST APIs'],
+    skills: ['Node.js', 'Express', 'FastAPI', 'REST APIs', 'PostgreSQL', 'MongoDB', 'Firebase'],
   },
   {
     category: 'Tools',
     color: 'var(--neon-green)',
-    skills: ['Git', 'Figma', 'VS Code', 'Vercel', 'Docker basics', 'Linux'],
+    skills: ['Git', 'GitHub', 'Docker', 'Linux', 'Vercel', 'PyTorch', 'pytest'],
   },
 ];
 
 // Progress bar skills
 const BAR_SKILLS = [
-  { name: 'React / Next.js', pct: 90 },
-  { name: 'Python', pct: 78 },
-  { name: 'TypeScript', pct: 82 },
-  { name: 'Firebase', pct: 75 },
-  { name: 'Figma / UI Design', pct: 80 },
+  { name: 'React / Next.js', pct: 86 },
+  { name: 'Python', pct: 82 },
+  { name: 'ML / Data Science', pct: 74 },
+  { name: 'SQL', pct: 76 },
+  { name: 'Backend / APIs', pct: 72 },
 ];
 
 // Radar polygon math
@@ -148,7 +148,7 @@ export default function Skills() {
             Skills &<br />
             <em>Stack</em>
           </h2>
-          <p className={styles.subtitle}>What I build with</p>
+          <p className={styles.subtitle}>Technical toolkit</p>
         </div>
 
         <div className={styles.body}>
