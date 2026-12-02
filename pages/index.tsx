@@ -12,16 +12,16 @@ const Home: NextPage = () => {
   return (
     <>
       <Head>
-        <title>Pratham Raj — Builder & Vibe Coder</title>
+        <title>Pratham Raj — AI/ML, Data Science & Software Engineering</title>
         <meta
           name="description"
-          content="Pratham Raj — B.Tech CSE student at Bennett University. Full-stack developer, AI enthusiast, and builder of seamless digital experiences."
+          content="Pratham Raj — B.Tech CSE student at Bennett University. B.Tech CSE student at Bennett University building software, machine learning projects, and deployed products."
         />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta property="og:title" content="Pratham Raj — Builder & Vibe Coder" />
         <meta
           property="og:description"
-          content="Full-stack developer building clean UIs, real projects, and software that actually helps people."
+          content="AI/ML, data science and software engineering projects—from research experiments to client-facing web products."
         />
         <meta property="og:type" content="website" />
         <meta name="theme-color" content="#050508" />
