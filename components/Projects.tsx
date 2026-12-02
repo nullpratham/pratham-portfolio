@@ -88,7 +88,7 @@ const PROJECTS = [
     featured: false,
     accent: 'var(--neon-green)',
   },
-];;
+];
 
 export default function Projects() {
   const sectionRef = useRef<HTMLElement>(null);
