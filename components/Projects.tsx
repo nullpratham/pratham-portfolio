@@ -177,7 +177,7 @@ export default function Projects() {
                 aria-label={`View ${featured.name} on GitHub`}
               >
                 <GithubLogo size={16} weight="fill" />
-                View on GitHub
+                View project
                 <ArrowUpRight size={16} weight="bold" />
               </a>
             </div>
@@ -227,7 +227,7 @@ export default function Projects() {
                 aria-label={`View ${p.name} on GitHub`}
               >
                 <GithubLogo size={14} weight="fill" />
-                GitHub
+                View project
                 <ArrowUpRight size={14} weight="bold" />
               </a>
             </div>
