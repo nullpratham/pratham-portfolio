@@ -26,7 +26,7 @@ const HIGHLIGHTS = [
   {
     Icon: Lightning,
     title: 'Full-Stack',
-    desc: 'React, Next.js, Python, Firebase — end to end.',
+    desc: 'React, Next.js, Python and ML — from implementation to deployment.',
   },
 ];
 
@@ -107,24 +107,17 @@ export default function About() {
         <div className={styles.body}>
           <div ref={textRef} className={styles.textCol}>
             <p>
-              I'm <strong>Pratham Raj</strong>, a B.Tech CSE student at Bennett
-              University (2026) who genuinely loves building things. Not just for
-              assignments — for real users with real problems.
+              I'm <strong>Pratham Raj</strong>, a B.Tech Computer Science student at Bennett University (2024–2028), with an 8.44 CGPA. I enjoy building software that solves practical problems and exploring machine learning through research and projects.
             </p>
             <p>
-              I've shipped full-stack products using <strong>React</strong>,{' '}
-              <strong>Next.js</strong>, <strong>Python</strong>, and{' '}
-              <strong>Firebase</strong>, led PR initiatives that reached thousands
-              of students, and maintained an 8.0 CGPA along the way.
+              I've delivered a paid client website end-to-end, led SynergAI through May 2026, and served as PR & Outreach Lead at the Fullstack Club. My work spans full-stack development, ML experimentation, federated NLP, and model-serving APIs.
             </p>
             <p>
-              I'm the kind of engineer who cares about the <em>feel</em> of a
-              product, not just its function. Clean interfaces, smooth
-              interactions, and code that doesn't scare future contributors.
+              I care about both the product experience and the engineering underneath it: readable code, sound evaluation, reliable APIs, and thoughtful interfaces.
             </p>
 
             <div className={styles.chips}>
-              {['Next.js', 'React', 'TypeScript', 'Python', 'Firebase', 'Figma', 'GSAP', 'Node.js'].map((t) => (
+              {['Python', 'C++', 'SQL', 'Machine Learning', 'PyTorch', 'React', 'Next.js', 'FastAPI', 'Docker'].map((t) => (
                 <span key={t} className={styles.chip}>{t}</span>
               ))}
             </div>
