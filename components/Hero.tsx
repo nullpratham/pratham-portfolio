@@ -6,9 +6,9 @@ import { ArrowUpRight, GithubLogo, LinkedinLogo } from '@phosphor-icons/react';
 import styles from './Hero.module.css';
 
 const STATS = [
-  { num: '4+', label: 'Projects Built' },
-  { num: '8.0', label: 'CGPA' },
-  { num: '1yr', label: 'PR & Outreach' },
+  { num: '7+', label: 'Projects' },
+  { num: '8.44', label: 'CGPA' },
+  { num: 'Lead', label: 'Project & Club Roles' },
 ];
 
 export default function Hero() {
@@ -90,7 +90,7 @@ export default function Hero() {
         <div className={styles.content}>
           <div ref={badgeRef} className={styles.badge}>
             <span className={styles.badgeDot} aria-hidden="true" />
-            <span className="mono">B.Tech CSE · Bennett University · 2026</span>
+            <span className="mono">B.Tech CSE · Bennett University · 2024–2028</span>
           </div>
 
           <h1 ref={nameRef} className={styles.name}>
@@ -99,9 +99,7 @@ export default function Hero() {
           </h1>
 
           <p ref={tagRef} className={styles.tagline}>
-            Builder. <strong>Vibe Coder.</strong> I make things that feel{' '}
-            <em>seamless</em> — clean UIs, real projects, and software that
-            actually helps people.
+            AI/ML and software engineering student. I build practical products, explore reliable machine learning, and take projects from idea to deployment.
           </p>
 
           <div ref={actionsRef} className={styles.actions}>
@@ -145,7 +143,7 @@ export default function Hero() {
             <div className={styles.photoGlowRing} aria-hidden="true" />
             <Image
               src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/pratham.jpg`}
-              alt="Pratham Raj — Builder & Vibe Coder"
+              alt="Pratham Raj — AI/ML · Software Developer"
               width={420}
               height={560}
               priority
@@ -156,7 +154,7 @@ export default function Hero() {
               <span className={styles.photoTagDot} aria-hidden="true" />
               <div>
                 <strong>Pratham Raj</strong>
-                <span className="mono" style={{ fontSize: 10 }}>Available for work</span>
+                <span className="mono" style={{ fontSize: 10 }}>Open to internships</span>
               </div>
             </div>
           </div>
@@ -164,7 +162,7 @@ export default function Hero() {
           {/* Floating accent cards */}
           <div className={styles.floatCard1} aria-hidden="true">
             <span className={styles.floatCardLabel}>Stack</span>
-            <span className={styles.floatCardValue}>React · Next.js · Python</span>
+            <span className={styles.floatCardValue}>Python · C++ · SQL · ML</span>
           </div>
           <div className={styles.floatCard2} aria-hidden="true">
             <span className={styles.floatCardIcon}>✦</span>
