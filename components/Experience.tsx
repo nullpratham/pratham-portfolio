@@ -35,7 +35,7 @@ const EXPERIENCE = [
     desc: 'Led public relations and outreach initiatives for the university Fullstack Club.',
     tags: ['Outreach', 'Communication', 'Leadership'],
   },
-];;
+];
 
 export default function Experience() {
   const sectionRef = useRef<HTMLElement>(null);
