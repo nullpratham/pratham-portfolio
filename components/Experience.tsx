@@ -8,34 +8,34 @@ gsap.registerPlugin(ScrollTrigger);
 
 const EXPERIENCE = [
   {
-    date: 'Aug 2025 – Present',
-    role: 'SynergAI Project Lead',
-    org: 'Personal Project',
-    desc: 'Led SynergAI as a 2-person team, owning the full build end-to-end — architecture, development, and delivery from concept to shipped product.',
-    tags: ['AI', 'Leadership', 'React', 'Firebase'],
+    date: 'Summer 2026',
+    role: 'Paid Freelance Web Developer',
+    org: 'CCLNoida.in',
+    desc: 'Delivered and deployed a client website that is currently in use. Owned implementation and delivery using React, Next.js, Node.js, GSAP and Lenis.',
+    tags: ['Freelance', 'React', 'Next.js', 'Deployment'],
   },
   {
-    date: 'Jan 2025 – Jul 2025',
-    role: 'Full-Stack Developer (Intern)',
-    org: 'StartupXYZ',
-    desc: 'Built and maintained customer-facing web features in Next.js. Improved core web vitals scores by 40% and shipped 12+ features in 6 months.',
-    tags: ['Next.js', 'TypeScript', 'PostgreSQL'],
+    date: 'Aug 2025 – May 2026',
+    role: 'Project Lead',
+    org: 'SynergAI',
+    desc: 'Led a two-person team across system architecture, ML pipeline, product interface and implementation.',
+    tags: ['Project Leadership', 'ML', 'React'],
   },
   {
-    date: 'Sep 2024 – Dec 2024',
-    role: 'PR & Outreach Lead',
-    org: 'TechBridge Bennett',
-    desc: 'Managed PR campaigns reaching 3,000+ students. Organised 5 inter-college tech events and grew the club social following by 180%.',
-    tags: ['PR', 'Community', 'Events'],
-  },
-  {
-    date: '2023 – Present',
-    role: 'B.Tech Computer Science',
+    date: '2024 – 2028',
+    role: 'B.Tech Computer Science & Engineering',
     org: 'Bennett University',
-    desc: 'CGPA: 8.0. Relevant coursework: Data Structures, Algorithms, OS, DBMS, Machine Learning, Web Dev.',
-    tags: ['Education', 'CGPA 8.0'],
+    desc: 'CGPA: 8.44/10 · Last SGPA: 8.6/10. Coursework includes DSA, DBMS, OS, Computer Networks, Computer Architecture and Machine Learning.',
+    tags: ['Education', 'CGPA 8.44'],
   },
-];
+  {
+    date: '2026',
+    role: 'PR & Outreach Lead',
+    org: 'Fullstack Club · Bennett University',
+    desc: 'Led public relations and outreach initiatives for the university Fullstack Club.',
+    tags: ['Outreach', 'Communication', 'Leadership'],
+  },
+];;
 
 export default function Experience() {
   const sectionRef = useRef<HTMLElement>(null);
